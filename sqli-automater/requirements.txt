@@ -1,0 +1,9 @@
+requests>=2.28.0
+urllib3>=1.26.0
+colorama>=0.4.6
+
+# Optional: headless browser support
+# playwright>=1.40.0
+
+# Optional: AI WAF bypass (needs local Ollama or OpenAI key)
+# openai>=1.0.0

@@ -1,0 +1,55 @@
+# Recon output (sensitive target data)
+*_recon/
+*_out/
+ssrf_csrf_out/
+output/
+.checkpoint
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+*.egg-info/
+
+# Large archives
+*.zip
+*.tar.gz
+
+# Database files
+*.db
+*.sqlite
+
+# HTML reports (may contain sensitive target info)
+*.html
+
+# API keys / secrets
+.env
+*.env
+provider-config.yaml
+
+# Wordlists (too large)
+wordlists/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude/AI tool configs
+.claude/
+.claude-flow/
+
+# Embedded git repos (submodules)
+sqli-automater/PayloadsAllTheThings/
+Claude-BugHunter/
+
+# Backup files
+*.bak
+
+# Findings / scan outputs
+findings.json
+arjun_targets.txt

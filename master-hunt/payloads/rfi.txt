@@ -1,0 +1,3 @@
+http://evil.example/rfi.txt
+https://raw.githubusercontent.com/payloadbox/rfi-lfi-payload-list/master/README.md
+//evil.example/rfi.txt

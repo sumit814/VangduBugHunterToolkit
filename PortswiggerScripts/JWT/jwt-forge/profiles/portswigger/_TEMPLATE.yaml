@@ -1,0 +1,27 @@
+# Copy this and set base_url to YOUR unique lab URL (each account gets its own).
+# Run:  jwt-forge scan --profile <file> --base-url https://<LAB-ID>.web-security-academy.net --verbose
+name: portswigger-template
+base_url: "https://REPLACE-ME.web-security-academy.net"
+protected_path: "/admin"
+cookie_name: session
+send_as: cookie
+
+# A normal user hitting /admin is refused; an admin sees the user list + Delete controls.
+success_regex: "(?i)(admin panel|Delete|block=admin)"
+failure_regex: "(?i)(Admin interface only available|Unauthorized|not have access|only available if logged in as an administrator)"
+
+# PortSwigger login form carries a hidden csrf token.
+login:
+  path: /login
+  method: POST
+  csrf_regex: 'name="csrf"[^>]*value="([^"]+)"'
+  csrf_field: csrf
+  fields:
+    username: wiener
+    password: peter
+
+# Flip the lab to "Solved" by deleting carlos with the forged admin token.
+solve_action:
+  path: "/admin/delete?username=carlos"
+  method: GET
+solved_regex: "(?i)(is-solved|Congratulations|solved the lab)"

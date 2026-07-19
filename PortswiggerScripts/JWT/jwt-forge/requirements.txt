@@ -1,0 +1,6 @@
+httpx>=0.27
+cryptography>=42.0
+PyYAML>=6.0
+rich>=13.0
+# optional, speeds up algorithm-confusion-no-key (sig2n) modulus recovery:
+# gmpy2>=2.1
